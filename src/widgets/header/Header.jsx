@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { FaSearch } from 'react-icons/fa'
 import { SiWondersharefilmora } from 'react-icons/si'
-import styles from './Header.module.sass'
+import styles from './Header.module.scss'
 
 function Header () {
   const [isOpen, setIsOpen] = useState(false)

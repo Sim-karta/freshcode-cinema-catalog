@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.footContainer {
+  background: #292929;
+  color: white;
+  width: 100%;
+  padding: 40px 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+
+  @media screen and (max-width: 800px) {
+    padding: 30px 16px;
+    gap: 24px;
+  }
+}
+
+.footRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footBtn {
+  padding: 10px 30px;
+  border: none;
+  border-radius: 20px;
+  background: #d4af37;
+  font-weight: 600;
+  cursor: pointer;
+  @media screen and (max-width: 800px) {
+    padding: 10px 20px;
+  }
+
+  &:hover {
+    background: #9b8027;
+  }
+}
+
+.footBotText {
+  color: #a3a3a3;
+}
+
+.socialContainer {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 20px;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.linksContainer {
+  display: flex;
+  gap: 40px;
+  @media screen and (max-width: 800px) {
+    gap: 20px;
+  }
+}
+
+.linksElement {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  &:hover {
+    color: #d4af37;
+  }
+}
+
+.supportContainer {
+  background: #292929;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+  height: 100%;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.supEmail {
+  text-decoration: none;
+  color: white;
+
+  &:visited {
+    color: white;
+  }
+
+  &:hover {
+    color: #d4af37;
+  }
+}

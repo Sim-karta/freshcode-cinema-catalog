@@ -1,0 +1,182 @@
+[
+    {
+        "id": 1,
+        "name": "Leonardo DiCaprio",
+        "biography": "American actor and producer, Academy Award winner.",
+        "photo": "/images/actors/leonardo-dicaprio.jpg",
+        "movies": [
+            1
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Joseph Gordon-Levitt",
+        "biography": "American actor and filmmaker.",
+        "photo": "/images/actors/joseph-gordon-levitt.jpg",
+        "movies": [
+            1
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Elliot Page",
+        "biography": "Canadian actor known for dramatic and independent roles.",
+        "photo": "/images/actors/elliot-page.jpg",
+        "movies": [
+            1
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Christian Bale",
+        "biography": "British actor known for intense physical transformations.",
+        "photo": "/images/actors/christian-bale.jpg",
+        "movies": [
+            2
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Heath Ledger",
+        "biography": "Australian actor remembered for his role as the Joker.",
+        "photo": "/images/actors/heath-ledger.jpg",
+        "movies": [
+            2
+        ]
+    },
+    {
+        "id": 6,
+        "name": "John Travolta",
+        "biography": "American actor and dancer.",
+        "photo": "/images/actors/john-travolta.jpg",
+        "movies": [
+            3
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Samuel L. Jackson",
+        "biography": "American actor with one of the highest-grossing film careers.",
+        "photo": "/images/actors/samuel-l-jackson.jpg",
+        "movies": [
+            3
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Uma Thurman",
+        "biography": "American actress known for collaborations with Quentin Tarantino.",
+        "photo": "/images/actors/uma-thurman.jpg",
+        "movies": [
+            3
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Tom Hanks",
+        "biography": "American actor, two-time Academy Award winner.",
+        "photo": "/images/actors/tom-hanks.jpg",
+        "movies": [
+            4
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Keanu Reeves",
+        "biography": "Canadian actor known for action and sci-fi roles.",
+        "photo": "/images/actors/keanu-reeves.jpg",
+        "movies": [
+            5
+        ]
+    },
+    {
+        "id": 11,
+        "name": "Carrie-Anne Moss",
+        "biography": "Canadian actress best known for playing Trinity.",
+        "photo": "/images/actors/carrie-anne-moss.jpg",
+        "movies": [
+            5
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Matthew McConaughey",
+        "biography": "American actor, Academy Award winner.",
+        "photo": "/images/actors/matthew-mcconaughey.jpg",
+        "movies": [
+            6
+        ]
+    },
+    {
+        "id": 13,
+        "name": "Anne Hathaway",
+        "biography": "American actress, Academy Award winner.",
+        "photo": "/images/actors/anne-hathaway.jpg",
+        "movies": [
+            6
+        ]
+    },
+    {
+        "id": 14,
+        "name": "Song Kang-ho",
+        "biography": "South Korean actor, frequent collaborator of Bong Joon-ho.",
+        "photo": "/images/actors/song-kang-ho.jpg",
+        "movies": [
+            7
+        ]
+    },
+    {
+        "id": 15,
+        "name": "Tim Robbins",
+        "biography": "American actor and director.",
+        "photo": "/images/actors/tim-robbins.jpg",
+        "movies": [
+            8
+        ]
+    },
+    {
+        "id": 16,
+        "name": "Morgan Freeman",
+        "biography": "American actor known for his distinctive voice.",
+        "photo": "/images/actors/morgan-freeman.jpg",
+        "movies": [
+            8
+        ]
+    },
+    {
+        "id": 17,
+        "name": "Russell Crowe",
+        "biography": "New Zealand-born actor, Academy Award winner.",
+        "photo": "/images/actors/russell-crowe.jpg",
+        "movies": [
+            9
+        ]
+    },
+    {
+        "id": 18,
+        "name": "Joaquin Phoenix",
+        "biography": "American actor, Academy Award winner.",
+        "photo": "/images/actors/joaquin-phoenix.jpg",
+        "movies": [
+            9
+        ]
+    },
+    {
+        "id": 19,
+        "name": "Rumi Hiiragi",
+        "biography": "Japanese actress, voice of Chihiro in Spirited Away.",
+        "photo": "/images/actors/rumi-hiiragi.jpg",
+        "movies": [
+            10
+        ]
+    },
+    {
+        "id": 20,
+        "name": "Miyu Irino",
+        "biography": "Japanese voice actor, voice of Haku in Spirited Away.",
+        "photo": "/images/actors/miyu-irino.jpg",
+        "movies": [
+            10
+        ]
+    }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "name": "Warner Bros.",
+    "description": "American film and television studio.",
+    "logo": "/images/studios/warner-bros.png",
+    "country": "USA",
+    "foundedYear": 1923,
+    "movies": [
+      1,
+      2,
+      5,
+      6
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Legendary Pictures",
+    "description": "American production company behind many blockbusters.",
+    "logo": "/images/studios/legendary-pictures.png",
+    "country": "USA",
+    "foundedYear": 2000,
+    "movies": [
+      1,
+      2,
+      6
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Miramax",
+    "description": "American independent film studio.",
+    "logo": "/images/studios/miramax.png",
+    "country": "USA",
+    "foundedYear": 1979,
+    "movies": [
+      3
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Paramount Pictures",
+    "description": "One of the oldest film studios in the world.",
+    "logo": "/images/studios/paramount-pictures.png",
+    "country": "USA",
+    "foundedYear": 1912,
+    "movies": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Castle Rock Entertainment",
+    "description": "American production company founded by Rob Reiner and partners.",
+    "logo": "/images/studios/castle-rock-entertainment.png",
+    "country": "USA",
+    "foundedYear": 1987,
+    "movies": [
+      8
+    ]
+  },
+  {
+    "id": 6,
+    "name": "CJ Entertainment",
+    "description": "South Korean entertainment and film distribution company.",
+    "logo": "/images/studios/cj-entertainment.png",
+    "country": "South Korea",
+    "foundedYear": 1995,
+    "movies": [
+      7
+    ]
+  },
+  {
+    "id": 7,
+    "name": "DreamWorks Pictures",
+    "description": "American film studio known for epic dramas and blockbusters.",
+    "logo": "/images/studios/dreamworks-pictures.png",
+    "country": "USA",
+    "foundedYear": 1994,
+    "movies": [
+      9
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Universal Pictures",
+    "description": "American film studio and one of the Big Five.",
+    "logo": "/images/studios/universal-pictures.png",
+    "country": "USA",
+    "foundedYear": 1912,
+    "movies": [
+      9
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Studio Ghibli",
+    "description": "Japanese animation studio known for hand-drawn feature films.",
+    "logo": "/images/studios/studio-ghibli.png",
+    "country": "Japan",
+    "foundedYear": 1985,
+    "movies": [
+      10
+    ]
+  }
+]

@@ -1,4 +1,6 @@
+import { useState } from 'react'
 import styles from './ActorCard.module.sass'
+import noPhoto from './no-photo.webp'
 
 const actor = {
   id: 1,
@@ -12,13 +14,20 @@ const actor = {
 
 function ActorCard () {
   const { name, biography, photo, movies } = actor
+  const [failedPhoto, setFailedPhoto] = useState(null)
+  const hasPhoto = photo && failedPhoto !== photo
   return (
     <article className={styles.actorCardContainer}>
       <div className={styles.photoContainer}>
-        <img className={styles.photo} src={photo} alt='Leonardo DiCaprio' />
+        <img
+          className={styles.photo}
+          src={hasPhoto ? photo : noPhoto}
+          alt={name}
+          onError={() => setFailedPhoto(photo)}
+        />
       </div>
       <div className={styles.actorInfo}>
-        <p className={styles.name}>{name}</p>
+        <h3 className={styles.name}>{name}</h3>
         <p className={styles.biography}>{biography}</p>
         <ul className={styles.movies}>
           {movies.map(movie => (
